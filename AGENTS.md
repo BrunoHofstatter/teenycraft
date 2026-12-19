@@ -32,6 +32,9 @@ This repo already contains a working battle foundation, Titan Manager inventory 
 - [docs/progression/leveling.md](docs/progression/leveling.md) and [docs/progression/economy-and-shops.md](docs/progression/economy-and-shops.md) for progression and economy tasks
 - [docs/roadmap/README.md](docs/roadmap/README.md) only for exploratory or future-facing work
 
+## Repo Support
+Only when asked to use the Repo Support workflow, read [repoSupport/overview.md](repoSupport/overview.md), then follow the relevant task guide.
+
 ## Non-Negotiable Rules
 - All numeric gameplay balance values belong in [`src/main/java/bruhof/teenycraft/TeenyBalance.java`](src/main/java/bruhof/teenycraft/TeenyBalance.java). Do not hardcode balance numbers in feature logic.
 - Figure, ability, NPC team, and other content that is intended to be data-driven should live in JSON/data loaders, not as scattered hardcoded values.
